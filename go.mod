@@ -3,7 +3,7 @@ module github.com/ykgmfq/SystemPub
 go 1.26.0
 
 require (
-	github.com/coreos/go-systemd/v22 v22.7.0
+	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/eclipse/paho.golang v0.24.0
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
